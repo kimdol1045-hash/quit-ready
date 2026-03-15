@@ -1,0 +1,19 @@
+/* Severance page - date input styling */
+.field-input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
+  position: relative;
+}
+
+.field-input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
+}
+
+.field-input[type="date"]::-webkit-calendar-picker-indicator {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  opacity: 0.5;
+}

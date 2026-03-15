@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="300" y1="0" x2="300" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3182F6"/>
+      <stop offset="1" stop-color="#1B64DA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 배경 -->
+  <rect width="600" height="600" fill="url(#bg)"/>
+
+  <!-- 클립보드 본체 -->
+  <rect x="185" y="170" width="230" height="290" rx="24" fill="rgba(255,255,255,0.2)"/>
+
+  <!-- 클립보드 상단 클립 -->
+  <rect x="245" y="150" width="110" height="40" rx="12" fill="rgba(255,255,255,0.35)"/>
+
+  <!-- 체크 항목 라인 1 (체크됨) -->
+  <rect x="220" y="230" width="16" height="16" rx="4" fill="#FFFFFF"/>
+  <path d="M224 238 L228 242 L236 232" stroke="#3182F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="248" y="233" width="120" height="8" rx="4" fill="rgba(255,255,255,0.6)"/>
+
+  <!-- 체크 항목 라인 2 (체크됨) -->
+  <rect x="220" y="270" width="16" height="16" rx="4" fill="#FFFFFF"/>
+  <path d="M224 278 L228 282 L236 272" stroke="#3182F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="248" y="273" width="100" height="8" rx="4" fill="rgba(255,255,255,0.6)"/>
+
+  <!-- 체크 항목 라인 3 (체크됨) -->
+  <rect x="220" y="310" width="16" height="16" rx="4" fill="#FFFFFF"/>
+  <path d="M224 318 L228 322 L236 312" stroke="#3182F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="248" y="313" width="130" height="8" rx="4" fill="rgba(255,255,255,0.6)"/>
+
+  <!-- 체크 항목 라인 4 (미체크) -->
+  <rect x="220" y="350" width="16" height="16" rx="4" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" fill="none"/>
+  <rect x="248" y="353" width="90" height="8" rx="4" fill="rgba(255,255,255,0.3)"/>
+
+  <!-- 체크 항목 라인 5 (미체크) -->
+  <rect x="220" y="390" width="16" height="16" rx="4" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" fill="none"/>
+  <rect x="248" y="393" width="110" height="8" rx="4" fill="rgba(255,255,255,0.3)"/>
+
+  <!-- 큰 체크마크 (우하단) -->
+  <circle cx="410" cy="410" r="60" fill="#FFFFFF"/>
+  <path d="M385 410 L402 427 L438 391" stroke="#3182F6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
